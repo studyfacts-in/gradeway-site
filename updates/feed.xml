@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Gradeway updates</title>
+    <link>https://gradeway.in/updates/</link>
+    <description>Dated updates when an official student visa fee, rule or deadline changes for study abroad from India.</description>
+    <language>en-IN</language>
+    <atom:link href="https://gradeway.in/updates/feed.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>UK Graduate route drops to 18 months for applications from 1 January 2027</title>
+      <link>https://gradeway.in/updates/2026-12-20-uk-graduate-route-18-months/</link>
+      <guid isPermaLink="true">https://gradeway.in/updates/2026-12-20-uk-graduate-route-18-months/</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description>GOV.UK lists a 2-year Graduate visa for applications up to 31 December 2026 and 18 months from 1 January 2027; the fee is £937.</description>
+    </item>
+  </channel>
+</rss>
