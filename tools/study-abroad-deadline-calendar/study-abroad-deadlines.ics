@@ -1,0 +1,625 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gradeway//Study abroad deadline calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gradeway study abroad deadlines
+BEGIN:VEVENT
+UID:nl-ind-funds-amount-validity@gradeway.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20270101
+SUMMARY:Netherlands: IND monthly funds amount for study (EUR 1\,130.77 for 
+ hbo/university) is valid only to 31 December 2026; IND republishes amounts
+  for the next period
+DESCRIPTION:These amounts are valid from 1 January 2026 up to and including
+  31 December 2026. Cycle: amounts for 2026. Official page: https://ind.nl/
+ en/required-amounts-income-requirements. Checked 2026-12-25. Confirm on th
+ e official page before acting.
+URL:https://ind.nl/en/required-amounts-income-requirements
+END:VEVENT
+BEGIN:VEVENT
+UID:sch-maeci-italian-government-scholarships@gradeway.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20260326
+DTEND;VALUE=DATE:20260327
+SUMMARY:Italy: Scholarships for foreign students and Italian citizens livin
+ g abroad (IRE) awarded by the Italian Government (MAECI): closing date
+DESCRIPTION:Closing date as the funder’s page gives it. Cycle: 2026-2027 
+ academic year. Official page: https://ambnewdelhi.esteri.it/wp-content/upl
+ oads/2026/03/10333057Bando-26-27-ENG.pdf. Checked 2026-12-25. Confirm on t
+ he official page before acting.
+URL:https://ambnewdelhi.esteri.it/wp-content/uploads/2026/03/10333057Bando-
+ 26-27-ENG.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:sch-jn-tata-endowment-loan-scholarship@gradeway.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20260329
+DTEND;VALUE=DATE:20260330
+SUMMARY:any: J N Tata Endowment Loan Scholarship: closing date
+DESCRIPTION:Closing date as the funder’s page gives it. Cycle: Fall 2026 
+ - Spring 2027 program. Official page: https://jntataendowment.org/. Checke
+ d 2026-12-25. Confirm on the official page before acting.
+URL:https://jntataendowment.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:sch-inlaks-shivdasani-scholarship@gradeway.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20260331
+DTEND;VALUE=DATE:20260401
+SUMMARY:multiple countries: The Inlaks Scholarship: closing date
+DESCRIPTION:Closing date as the funder’s page gives it. Cycle: 2026 round
+  (academic year 2026-27). Official page: https://www.inlaksfoundation.org/
+ opportunities/scholarship/. Checked 2026-12-25. Confirm on the official pa
+ ge before acting.
+URL:https://www.inlaksfoundation.org/opportunities/scholarship/
+END:VEVENT
+BEGIN:VEVENT
+UID:sch-kc-mahindra-scholarship-pg-abroad@gradeway.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20260430
+DTEND;VALUE=DATE:20260501
+SUMMARY:any: K C Mahindra Scholarship for Postgraduate Studies (Abroad): cl
+ osing date
+DESCRIPTION:Closing date as the funder’s page gives it. Cycle: academic y
+ ear 2026 (programmes starting August 2026 to February 2027). Official page
+ : https://www.kcmet.org/what-we-do-Scholarship-Grants.aspx. Checked 2026-1
+ 2-25. Confirm on the official page before acting.
+URL:https://www.kcmet.org/what-we-do-Scholarship-Grants.aspx
+END:VEVENT
+BEGIN:VEVENT
+UID:sch-rhodes-scholarship-india@gradeway.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20260723
+DTEND;VALUE=DATE:20260724
+SUMMARY:United Kingdom: The Rhodes Scholarship for India: closing date
+DESCRIPTION:Closing date as the funder’s page gives it. Cycle: cycle with
+  age date 1 October 2026 and degree completion by July 2027; main page say
+ s applications reopen in 2027 for entry in 2028. Official page: https://ww
+ w.rhodeshouse.ox.ac.uk/scholarships/applications/india/. Checked 2026-12-2
+ 5. Confirm on the official page before acting.
+URL:https://www.rhodeshouse.ox.ac.uk/scholarships/applications/india/
+END:VEVENT
+BEGIN:VEVENT
+UID:uk-ucas-2027-submit-opens@gradeway.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:United Kingdom: UCAS: completed applications for 2027 entry can be 
+ sent to UCAS
+DESCRIPTION:01 Sep (2026). Cycle: 2027 entry. Official page: https://www.uc
+ as.com/applying/applying-to-university/dates-and-deadlines-for-uni-applica
+ tions. Checked 2026-12-25. Confirm on the official page before acting.
+URL:https://www.ucas.com/applying/applying-to-university/dates-and-deadline
+ s-for-uni-applications
+END:VEVENT
+BEGIN:VEVENT
+UID:france-etudes-en-france-2027-non-dap-registration@gradeway.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20270116
+SUMMARY:France: Etudes en France: registration window for applications to 2
+ nd or 3rd year of a bachelor or to a master (non-DAP)\, applicants from In
+ dia
+DESCRIPTION:Registrations open on 1st October 2026; close on 15 January 202
+ 7. Cycle: registrations 1 Oct 2026 to 15 Jan 2027 (the page does not name 
+ an academic year). Official page: https://www.inde.campusfrance.org/etudes
+ -en-france-studying-in-france-procedure-calendar. Checked 2026-12-25. Conf
+ irm on the official page before acting.
+URL:https://www.inde.campusfrance.org/etudes-en-france-studying-in-france-p
+ rocedure-calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:france-etudes-en-france-2027-dap-registration@gradeway.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20270116
+SUMMARY:France: Etudes en France: registration window for first-year bachel
+ or (DAP) applications\, applicants from India
+DESCRIPTION:Registrations open on 1st October 2026; close on 15 January 202
+ 7. Cycle: registrations 1 Oct 2026 to 15 Jan 2027 (the page does not name 
+ an academic year). Official page: https://www.inde.campusfrance.org/etudes
+ -en-france-studying-in-france-procedure-calendar. Checked 2026-12-25. Conf
+ irm on the official page before acting.
+URL:https://www.inde.campusfrance.org/etudes-en-france-studying-in-france-p
+ rocedure-calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:nl-studielink-enrolment-opens-1-oct-2026@gradeway.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:Netherlands: Studielink: enrolment for academic year 2027-2028 open
+ s
+DESCRIPTION:Starting Thursday\, October 1st 2026\, you can submit your enro
+ llment for academic year 2027-2028 via Studielink.. Cycle: academic year 2
+ 027-2028. Official page: https://info.studielink.nl/en/news/submit-enrolme
+ nt-application-for-2027-2028. Checked 2026-12-25. Confirm on the official 
+ page before acting.
+URL:https://info.studielink.nl/en/news/submit-enrolment-application-for-202
+ 7-2028
+END:VEVENT
+BEGIN:VEVENT
+UID:au-student-visa-family-rules-2-oct-2026@gradeway.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261002
+DTEND;VALUE=DATE:20261003
+SUMMARY:Australia: New rules from this date: most Student visa applicants c
+ an no longer include family members; most holders must apply for a further
+  Student visa from outside Australia
+DESCRIPTION:From 2 October 2026\, new rules apply to including family membe
+ rs in Student visa applications.. Cycle: applications lodged on or after 2
+  Oct 2026. Official page: https://immi.homeaffairs.gov.au/visas/getting-a-
+ visa/visa-listing/student-500. Checked 2026-12-25. Confirm on the official
+  page before acting.
+URL:https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/stude
+ nt-500
+END:VEVENT
+BEGIN:VEVENT
+UID:uk-ucas-2027-oxbridge-med-15oct@gradeway.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+SUMMARY:United Kingdom: UCAS equal consideration date for Oxford\, Cambridg
+ e and most medicine\, dentistry and veterinary courses
+DESCRIPTION:15 Oct (2026)\, 18:00 UK time. Cycle: 2027 entry. Official page
+ : https://www.ucas.com/applying/applying-to-university/dates-and-deadlines
+ -for-uni-applications. Checked 2026-12-25. Confirm on the official page be
+ fore acting.
+URL:https://www.ucas.com/applying/applying-to-university/dates-and-deadline
+ s-for-uni-applications
+END:VEVENT
+BEGIN:VEVENT
+UID:sch-commonwealth-masters-nominated-uk@gradeway.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+SUMMARY:United Kingdom: Commonwealth Master's Scholarships: closing date
+DESCRIPTION:Closing date as the funder’s page gives it. Cycle: 2027/28. O
+ fficial page: https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-
+ scholarships/. Checked 2026-12-25. Confirm on the official page before act
+ ing.
+URL:https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarship
+ s/
+END:VEVENT
+BEGIN:VEVENT
+UID:germany-hochschulstart-sose-2027-application-window@gradeway.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20270116
+SUMMARY:Germany: hochschulstart.de (DoSV): application window for the natio
+ nwide-restricted courses (medicine\, dentistry\, pharmacy)\, summer semest
+ er 2027
+DESCRIPTION:Start der Bewerbungsphase 26.10.2026; Ende der Bewerbungsphase 
+ (Ausschlussfrist) 15.01.2027. Cycle: summer semester 2027. Official page: 
+ https://www.hochschulstart.de/bewerben-beobachten/termine. Checked 2026-12
+ -25. Confirm on the official page before acting.
+URL:https://www.hochschulstart.de/bewerben-beobachten/termine
+END:VEVENT
+BEGIN:VEVENT
+UID:ie-cao-2027-opens-5-nov@gradeway.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:Ireland: CAO online application facility opens for 2027 entry
+DESCRIPTION:5th November 2026 (12:00). Cycle: 2027 entry. Official page: ht
+ tps://www.cao.ie/index.php?page=timetableevents&bb=importantdates. Checked
+  2026-12-25. Confirm on the official page before acting.
+URL:https://www.cao.ie/index.php?page=timetableevents&bb=importantdates
+END:VEVENT
+BEGIN:VEVENT
+UID:sch-lester-b-pearson-international-scholarship@gradeway.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261107
+SUMMARY:Canada: Lester B. Pearson International Scholarships: closing date
+DESCRIPTION:Closing date as the funder’s page gives it. Cycle: studies be
+ ginning September 2027. Official page: https://future.utoronto.ca/pearson/
+ about/. Checked 2026-12-25. Confirm on the official page before acting.
+URL:https://future.utoronto.ca/pearson/about/
+END:VEVENT
+BEGIN:VEVENT
+UID:nz-pswv-level7-grad-diploma-16-nov-2026@gradeway.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+SUMMARY:New Zealand: Post-Study Work Visa eligibility extended to Level 7 g
+ raduate diploma graduates who hold a bachelor’s degree
+DESCRIPTION:From Monday 16 November 2026\, eligibility for a Post-Study Wor
+ k Visa will be extended. Cycle: from 16 Nov 2026. Official page: https://w
+ ww.immigration.govt.nz/about-us/news-centre/post-study-work-visa-eligibili
+ ty-extended-from-16-november-2026/. Checked 2026-12-20. Confirm on the off
+ icial page before acting.
+URL:https://www.immigration.govt.nz/about-us/news-centre/post-study-work-vi
+ sa-eligibility-extended-from-16-november-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:italy-visa-deadline-ay-2026-27@gradeway.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Italy: Italy: last day to submit a study visa application for degre
+ e courses\, academic year 2026/2027
+DESCRIPTION:entro e non oltre il 30 novembre 2026. Cycle: academic year 202
+ 6/2027. Official page: https://www.universitaly.it/it/studenti-stranieri. 
+ Checked 2026-12-25. Confirm on the official page before acting.
+URL:https://www.universitaly.it/it/studenti-stranieri
+END:VEVENT
+BEGIN:VEVENT
+UID:sch-tu-delft-justus-louise-van-effen-excellence-scholarship@gradeway.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Netherlands: Justus & Louise van Effen Excellence Scholarship (TU D
+ elft): closing date
+DESCRIPTION:Closing date as the funder’s page gives it. Cycle: MSc schola
+ rships; awardees informed by the end of March 2027. Official page: https:/
+ /www.tudelft.nl/en/education/study-programme-orientation/practical-matters
+ /scholarships. Checked 2026-12-25. Confirm on the official page before act
+ ing.
+URL:https://www.tudelft.nl/en/education/study-programme-orientation/practic
+ al-matters/scholarships
+END:VEVENT
+BEGIN:VEVENT
+UID:sch-national-overseas-scholarship-dosje@gradeway.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:any: National Overseas Scholarship: closing date
+DESCRIPTION:Closing date as the funder’s page gives it. Cycle: Selection 
+ year 2026-27\, round 2. Official page: https://www.dosje.gov.in/organisati
+ on/national-overseas-scholarship/. Checked 2026-12-25. Confirm on the offi
+ cial page before acting.
+URL:https://www.dosje.gov.in/organisation/national-overseas-scholarship/
+END:VEVENT
+BEGIN:VEVENT
+UID:sch-commonwealth-shared-uk@gradeway.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:United Kingdom: Commonwealth Shared Scholarships: closing date
+DESCRIPTION:Closing date as the funder’s page gives it. Cycle: 2027/28. O
+ fficial page: https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-s
+ cholarships-applications/. Checked 2026-12-25. Confirm on the official pag
+ e before acting.
+URL:https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships
+ -applications/
+END:VEVENT
+BEGIN:VEVENT
+UID:it-cimea-winter-break-21-dec-2026-17-jan-2027@gradeway.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20270118
+SUMMARY:Italy: CIMEA service winter break: no new requests can be submitted
+DESCRIPTION:CIMEA Service Winter Break: December 21\, 2026 – January 17\,
+  2027. No new requests can be submitted during this period; requests alrea
+ dy received continue to be worked on.. Cycle: winter break 2026-2027. Offi
+ cial page: https://www.cimea-diplome.it/page-service-announcement-christma
+ s. Checked 2026-12-25. Confirm on the official page before acting.
+URL:https://www.cimea-diplome.it/page-service-announcement-christmas
+END:VEVENT
+BEGIN:VEVENT
+UID:sch-ntu-nanyang-presidents-graduate-scholarship@gradeway.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Singapore: Nanyang President's Graduate Scholarship (NPGS): closing
+  date
+DESCRIPTION:Closing date as the funder’s page gives it. Cycle: Academic Y
+ ear 2027-2028. Official page: https://www.ntu.edu.sg/admissions/graduate/f
+ inancialmatters/scholarships/npgs. Checked 2026-12-25. Confirm on the offi
+ cial page before acting.
+URL:https://www.ntu.edu.sg/admissions/graduate/financialmatters/scholarship
+ s/npgs
+END:VEVENT
+BEGIN:VEVENT
+UID:uk-graduate-visa-18-months-from-1-jan-2027@gradeway.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:United Kingdom: Graduate visa length falls from 2 years to 18 month
+ s (3 years for doctorates unchanged)
+DESCRIPTION:2 years if you apply on or before 31 December 2026; 18 months i
+ f you apply on or after 1 January 2027. Cycle: Graduate visa applications 
+ from 1 Jan 2027. Official page: https://www.gov.uk/graduate-visa. Checked 
+ 2026-12-18. Confirm on the official page before acting.
+URL:https://www.gov.uk/graduate-visa
+END:VEVENT
+BEGIN:VEVENT
+UID:sch-france-excellence-eiffel@gradeway.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:France: France Excellence Eiffel Scholarship Program: closing date
+DESCRIPTION:Closing date as the funder’s page gives it. Cycle: 2027 campa
+ ign (results from 12 April 2027). Official page: https://www.campusfrance.
+ org/en/france-excellence-eiffel-scholarship-program. Checked 2026-12-25. C
+ onfirm on the official page before acting.
+URL:https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-pr
+ ogram
+END:VEVENT
+BEGIN:VEVENT
+UID:sch-gates-cambridge-scholarship@gradeway.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:United Kingdom: Gates Cambridge Scholarship: closing date
+DESCRIPTION:Closing date as the funder’s page gives it. Cycle: Entry in 2
+ 027/8\, international round. Official page: https://www.gatescambridge.org
+ /apply/timeline/. Checked 2026-12-25. Confirm on the official page before 
+ acting.
+URL:https://www.gatescambridge.org/apply/timeline/
+END:VEVENT
+BEGIN:VEVENT
+UID:uk-ucas-2027-equal-consideration-13jan@gradeway.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:United Kingdom: UCAS equal consideration date for most undergraduat
+ e courses\, 2027 entry
+DESCRIPTION:13 Jan (2027)\, 18:00 UK time. Cycle: 2027 entry. Official page
+ : https://www.ucas.com/applying/applying-to-university/dates-and-deadlines
+ -for-uni-applications. Checked 2026-12-18. Confirm on the official page be
+ fore acting.
+URL:https://www.ucas.com/applying/applying-to-university/dates-and-deadline
+ s-for-uni-applications
+END:VEVENT
+BEGIN:VEVENT
+UID:nl-studielink-numerus-fixus-closes-15-jan-2027@gradeway.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Netherlands: Studielink: closing date for numerus fixus programmes
+DESCRIPTION:until 23:59 on 15 January for numerus fixus programmes (“The 
+ closing date for registering for a numerus fixus programme is 15 January 2
+ 027.”). Cycle: academic year 2027-2028. Official page: https://info.stud
+ ielink.nl/en/how-to-use-studielink/make-sure-you-are-on-time. Checked 2026
+ -12-25. Confirm on the official page before acting.
+URL:https://info.studielink.nl/en/how-to-use-studielink/make-sure-you-are-o
+ n-time
+END:VEVENT
+BEGIN:VEVENT
+UID:germany-aps-dmat-2027-16-january@gradeway.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Germany: APS India digital Master Test (dMAT): test session 1 of 20
+ 27
+DESCRIPTION:Cycle 1: January 16\, 2027. Cycle: 2027 sessions; required for 
+ master's intakes from summer semester 2027 in affected fields. Official pa
+ ge: https://aps-india.de/dmat/. Checked 2026-12-25. Confirm on the officia
+ l page before acting.
+URL:https://aps-india.de/dmat/
+END:VEVENT
+BEGIN:VEVENT
+UID:ie-cao-2027-reduced-fee-20-jan@gradeway.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Ireland: CAO: apply online by this date for the reduced application
+  fee (EUR 35)
+DESCRIPTION:20th January 2027 (17:00). Cycle: 2027 entry. Official page: ht
+ tps://www.cao.ie/index.php?page=timetableevents&bb=importantdates. Checked
+  2026-12-25. Confirm on the official page before acting.
+URL:https://www.cao.ie/index.php?page=timetableevents&bb=importantdates
+END:VEVENT
+BEGIN:VEVENT
+UID:sch-charles-wallace-india-trust-scholarships@gradeway.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:United Kingdom: CWIT Scholarships (long-term awards for artists and
+  heritage professionals): closing date
+DESCRIPTION:Closing date as the funder’s page gives it. Cycle: not stated
+  by the funder. Official page: https://www.charleswallaceindiatrust.com/sc
+ holarships. Checked 2026-12-25. Confirm on the official page before acting
+ .
+URL:https://www.charleswallaceindiatrust.com/scholarships
+END:VEVENT
+BEGIN:VEVENT
+UID:sch-astar-graduate-scholarship-ags@gradeway.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Singapore: A*STAR Graduate Scholarship (AGS): closing date
+DESCRIPTION:Closing date as the funder’s page gives it. Cycle: Cycle 1\, 
+ 2027. Official page: https://www.a-star.edu.sg/scholarships/scholarships/a
+ gs--scholarship. Checked 2026-12-25. Confirm on the official page before a
+ cting.
+URL:https://www.a-star.edu.sg/scholarships/scholarships/ags--scholarship
+END:VEVENT
+BEGIN:VEVENT
+UID:ie-cao-2027-normal-closing-1-feb@gradeway.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Ireland: CAO normal closing date for applications\, 2027 entry
+DESCRIPTION:1st February (17:00). Cycle: 2027 entry. Official page: https:/
+ /www.cao.ie/index.php?page=timetableevents&bb=importantdates. Checked 2026
+ -12-25. Confirm on the official page before acting.
+URL:https://www.cao.ie/index.php?page=timetableevents&bb=importantdates
+END:VEVENT
+BEGIN:VEVENT
+UID:sch-mext-japanese-government-scholarship-india@gradeway.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Japan: MEXT (Japanese Government) Scholarships: closing date
+DESCRIPTION:Closing date as the funder’s page gives it. Cycle: 2027 calls
+ . Official page: https://www.in.emb-japan.go.jp/Education/japanese_governm
+ ent_scholarships.html. Checked 2026-12-25. Confirm on the official page be
+ fore acting.
+URL:https://www.in.emb-japan.go.jp/Education/japanese_government_scholarshi
+ ps.html
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-eju-2027-s1-application@gradeway.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270312
+SUMMARY:Japan: EJU 2027 first session: application period (JASSO; India ven
+ ue is New Delhi)
+DESCRIPTION:1st Session: From February 15 ... March 11\, 2027 (outside Japa
+ n). Cycle: EJU 2027\, first session. Official page: https://www.jasso.go.j
+ p/en/ryugaku/eju/about/eju_guide/2027.html. Checked 2026-12-25. Confirm on
+  the official page before acting.
+URL:https://www.jasso.go.jp/en/ryugaku/eju/about/eju_guide/2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:sch-heinrich-boell-tailwind-for-talents@gradeway.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Germany: Tailwind for Talents: Scholarships for Graduates and PhD s
+ tudents (Heinrich Boell Foundation): closing date
+DESCRIPTION:Closing date as the funder’s page gives it. Cycle: Spring 202
+ 7 and Fall 2027. Official page: https://www.boell.de/en/scholarships. Chec
+ ked 2026-12-25. Confirm on the official page before acting.
+URL:https://www.boell.de/en/scholarships
+END:VEVENT
+BEGIN:VEVENT
+UID:germany-aps-dmat-2027-13-march@gradeway.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Germany: APS India digital Master Test (dMAT): test session 2 of 20
+ 27
+DESCRIPTION:Cycle 2: March 13\, 2027. Cycle: 2027 sessions; required for ma
+ ster's intakes from summer semester 2027 in affected fields. Official page
+ : https://aps-india.de/dmat/. Checked 2026-12-25. Confirm on the official 
+ page before acting.
+URL:https://aps-india.de/dmat/
+END:VEVENT
+BEGIN:VEVENT
+UID:france-etudes-en-france-2027-university-reply@gradeway.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:France: Etudes en France: universities' reply and acceptance propos
+ als
+DESCRIPTION:University response and proposals for acceptance: before 15 Mar
+ ch 2027. Cycle: registrations 1 Oct 2026 to 15 Jan 2027 (the page does not
+  name an academic year). Official page: https://www.inde.campusfrance.org/
+ etudes-en-france-studying-in-france-procedure-calendar. Checked 2026-12-25
+ . Confirm on the official page before acting.
+URL:https://www.inde.campusfrance.org/etudes-en-france-studying-in-france-p
+ rocedure-calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:sch-narotam-sekhsaria-pg-scholarship@gradeway.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:any: NSF Post Graduate Scholarship (repayable interest-free financi
+ al assistance): closing date
+DESCRIPTION:Closing date as the funder’s page gives it. Cycle: Fall 2027.
+  Official page: https://pg.nsfoundation.co.in/application-process/. Checke
+ d 2026-12-25. Confirm on the official page before acting.
+URL:https://pg.nsfoundation.co.in/application-process/
+END:VEVENT
+BEGIN:VEVENT
+UID:france-etudes-en-france-2027-student-reply@gradeway.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:France: Etudes en France: last day for the student to answer accept
+ ance proposals
+DESCRIPTION:Student response: before 31 May 2027; no answer is treated as a
+  refusal. Cycle: registrations 1 Oct 2026 to 15 Jan 2027 (the page does no
+ t name an academic year). Official page: https://www.inde.campusfrance.org
+ /etudes-en-france-studying-in-france-procedure-calendar. Checked 2026-12-2
+ 5. Confirm on the official page before acting.
+URL:https://www.inde.campusfrance.org/etudes-en-france-studying-in-france-p
+ rocedure-calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-eju-2027-s1-exam@gradeway.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:Japan: EJU 2027 first session exam date
+DESCRIPTION:1st Session: June 20\, 2027 (Sunday). Cycle: EJU 2027\, first s
+ ession. Official page: https://www.jasso.go.jp/en/ryugaku/eju/about/eju_gu
+ ide/2027.html. Checked 2026-12-25. Confirm on the official page before act
+ ing.
+URL:https://www.jasso.go.jp/en/ryugaku/eju/about/eju_guide/2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:uk-ucas-2027-30jun@gradeway.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:United Kingdom: UCAS: applications received by this date are sent t
+ o universities; later ones go into Clearing
+DESCRIPTION:30 Jun (2027)\, 18:00 UK time. Cycle: 2027 entry. Official page
+ : https://www.ucas.com/applying/applying-to-university/dates-and-deadlines
+ -for-uni-applications. Checked 2026-12-25. Confirm on the official page be
+ fore acting.
+URL:https://www.ucas.com/applying/applying-to-university/dates-and-deadline
+ s-for-uni-applications
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-eju-2027-s2-application@gradeway.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270806
+SUMMARY:Japan: EJU 2027 second session: application period
+DESCRIPTION:2nd Session: From July 12 ... August 5\, 2027 (outside Japan). 
+ Cycle: EJU 2027\, second session. Official page: https://www.jasso.go.jp/e
+ n/ryugaku/eju/about/eju_guide/2027.html. Checked 2026-12-25. Confirm on th
+ e official page before acting.
+URL:https://www.jasso.go.jp/en/ryugaku/eju/about/eju_guide/2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:sch-konrad-adenauer-foundation-international-scholarship@gradeway.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Germany: Konrad Adenauer Foundation scholarships for international 
+ students: closing date
+DESCRIPTION:Closing date as the funder’s page gives it. Cycle: In-Germany
+  route\, 2027. Official page: https://www.kas.de/en/web/begabtenfoerderung
+ -und-kultur/international-talent-development. Checked 2026-12-25. Confirm 
+ on the official page before acting.
+URL:https://www.kas.de/en/web/begabtenfoerderung-und-kultur/international-t
+ alent-development
+END:VEVENT
+BEGIN:VEVENT
+UID:uk-ucas-2027-final-23sep@gradeway.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270924
+SUMMARY:United Kingdom: UCAS final date for 2027 entry applications
+DESCRIPTION:23 Sep (2027)\, 18:00 UK time. Cycle: 2027 entry. Official page
+ : https://www.ucas.com/applying/applying-to-university/dates-and-deadlines
+ -for-uni-applications. Checked 2026-12-18. Confirm on the official page be
+ fore acting.
+URL:https://www.ucas.com/applying/applying-to-university/dates-and-deadline
+ s-for-uni-applications
+END:VEVENT
+BEGIN:VEVENT
+UID:italy-visa-deadline-ay-2027-28@gradeway.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:Italy: Italy: last day to submit a study visa application for degre
+ e courses\, academic year 2027/2028
+DESCRIPTION:fissato al 31 ottobre 2027. Cycle: academic year 2027/2028. Off
+ icial page: https://www.universitaly.it/it/studenti-stranieri. Checked 202
+ 6-12-25. Confirm on the official page before acting.
+URL:https://www.universitaly.it/it/studenti-stranieri
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-eju-2027-s2-exam@gradeway.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:Japan: EJU 2027 second session exam date
+DESCRIPTION:2nd Session: November 14\, 2027 (Sunday). Cycle: EJU 2027\, sec
+ ond session. Official page: https://www.jasso.go.jp/en/ryugaku/eju/about/e
+ ju_guide/2027.html. Checked 2026-12-25. Confirm on the official page befor
+ e acting.
+URL:https://www.jasso.go.jp/en/ryugaku/eju/about/eju_guide/2027.html
+END:VEVENT
+END:VCALENDAR
